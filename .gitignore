@@ -1,0 +1,44 @@
+# Variables d'environnement sensibles
+backend/.env
+.env.local
+.env.production
+
+# Variables d'environnement frontend (garder frontend/.env pour la config React)
+# frontend/.env
+
+# Dépendances
+node_modules/
+frontend/node_modules/
+backend/__pycache__/
+backend/*.pyc
+backend/venv/
+backend/env/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Base de données locale
+*.db
+*.sqlite
+*.sqlite3
+
+# Fichiers de build
+frontend/build/
+frontend/dist/
+
+# Fichiers IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.tmp
+*.temp

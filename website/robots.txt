@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://af-med.com/sitemap.xml
+
+# Optimisations pour les moteurs de recherche
+Crawl-delay: 1
+
+# Bloquer les ressources non nécessaires
+Disallow: /assets/
+Disallow: /*.json$
+Disallow: /*.log$

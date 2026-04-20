@@ -1,0 +1,2 @@
+@echo off
+"C:\Users\LEONEL\Desktop\Hosp_Ges_MVP\.venv\Scripts\python.exe" -c "import mysql.connector; conn = mysql.connector.connect(host='localhost', user='root', password='', database='hospital_db'); cursor = conn.cursor(); cursor.execute('ALTER TABLE activity_logs ADD COLUMN IF NOT EXISTS level VARCHAR(20) DEFAULT \"info\", ADD COLUMN IF NOT EXISTS category VARCHAR(50), ADD COLUMN IF NOT EXISTS entity_type VARCHAR(50), ADD COLUMN IF NOT EXISTS entity_id BIGINT(20) UNSIGNED'); conn.commit(); print('✅ Table activity_logs mise à jour')"

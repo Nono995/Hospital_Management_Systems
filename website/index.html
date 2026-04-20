@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Af-MeD - Révolutionnez la Gestion Hospitalière</title>
+    <meta name="description" content="Af-MeD : Solution complète de gestion hospitalière avec IA, conformité RGPD et workflow optimisé pour les professionnels de santé.">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .gradient-text { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+        .animate-float { animation: float 6s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-20px); } }
+        .animate-pulse-slow { animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+        .bg-pattern { background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.15) 1px, transparent 0); background-size: 20px 20px; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i class="fas fa-heartbeat text-3xl text-blue-600 mr-3"></i>
+                        <span class="text-2xl font-bold gradient-text">Af-MeD</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#accueil" class="text-gray-700 hover:text-blue-600 transition-colors">Accueil</a>
+                    <a href="#fonctionnalites" class="text-gray-700 hover:text-blue-600 transition-colors">Fonctionnalités</a>
+                    <a href="#avantages" class="text-gray-700 hover:text-blue-600 transition-colors">Avantages</a>
+                    <a href="#demo" class="text-gray-700 hover:text-blue-600 transition-colors">Démo</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 transition-colors">Contact</a>
+                    <a href="#demo" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors">Essayer Gratuitement</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button">
+                        <i class="fas fa-bars text-gray-700"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="bg-pattern pt-20 pb-20 text-white" style="background: linear-gradient(135deg, #1e3a8a 0%, #3730a3 100%);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left">
+                    <h1 class="text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                        Révolutionnez votre 
+                        <span style="color: #67e8f9;">Gestion Hospitalière</span>
+                    </h1>
+                    <p class="text-xl mb-8 leading-relaxed" style="color: #bae6fd;">
+                        Af-MeD est la solution complète qui transforme la gestion hospitalière avec l'IA, 
+                        optimise vos workflows et améliore la qualité des soins.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#demo" class="px-8 py-4 rounded-lg font-semibold transition-colors inline-flex items-center" style="background-color: #ff6b6b; color: white;" onmouseover="this.style.backgroundColor='#ff5252'" onmouseout="this.style.backgroundColor='#ff6b6b'">
+                            <i class="fas fa-play mr-2"></i>
+                            Voir la Démo
+                        </a>
+                        <a href="#fonctionnalites" class="border-2 px-8 py-4 rounded-lg font-semibold transition-colors inline-flex items-center" style="border-color: rgba(59, 130, 246, 0.4); background-color: rgba(59, 130, 246, 0.2); color: white;" onmouseover="this.style.backgroundColor='rgba(59, 130, 246, 0.3)'" onmouseout="this.style.backgroundColor='rgba(59, 130, 246, 0.2)'">
+                            <i class="fas fa-info-circle mr-2"></i>
+                            En Savoir Plus
+                        </a>
+                    </div>
+                    <div class="mt-12 grid grid-cols-3 gap-8 text-center">
+                        <div>
+                            <div class="text-3xl font-bold" style="color: #facc15;">7</div>
+                            <div class="text-sm" style="color: #e0e7ff;">Rôles Utilisateurs</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold" style="color: #facc15;">100%</div>
+                            <div class="text-sm" style="color: #e0e7ff;">Conforme RGPD</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold" style="color: #facc15;">40%</div>
+                            <div class="text-sm" style="color: #e0e7ff;">Gain d'Efficacité</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="animate-float">
+                        <!-- Image principale avec plusieurs fallbacks -->
+                        <img id="heroImage" 
+                             src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Interface Af-MeD - Dashboard médical avec statistiques et formulaires" 
+                             class="rounded-2xl shadow-2xl w-full h-auto"
+                             onerror="loadFallbackImage(this)">
+                    </div>
+                    
+                    <!-- Overlay avec informations -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
+                    
+                    <!-- Badge "Nouveau" -->
+                    <div class="absolute -top-4 -right-4 px-4 py-2 rounded-full font-semibold animate-pulse-slow" style="background-color: #ff6b6b; color: white;">
+                        <i class="fas fa-star mr-1"></i>
+                        Nouveau !
+                    </div>
+                    
+                    <!-- Indicateurs de fonctionnalités -->
+                    <div class="absolute bottom-4 left-4 flex space-x-2">
+                        <div class="bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-medium" style="color: #1e3a8a;">
+                            <i class="fas fa-brain mr-1"></i>
+                            IA Intégrée
+                        </div>
+                        <div class="bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-medium" style="color: #1e3a8a;">
+                            <i class="fas fa-shield-alt mr-1"></i>
+                            RGPD
+                        </div>
+                    </div>
+                </div>
+
+                <script>
+                // Fonction pour gérer les images de fallback
+                function loadFallbackImage(img) {
+                    const fallbackImages = [
+                        'https://images.unsplash.com/photo-1551601651-2a8555f1a136?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+                        'https://images.unsplash.com/photo-1504813184591-01572f98c85f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+                        'https://images.unsplash.com/photo-1559757175-0eb30cd8c063?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+                        'https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+                        'https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+                        'https://via.placeholder.com/800x600/1e3a8a/ffffff?text=Af-MeD+Dashboard'
+                    ];
+                    
+                    const currentIndex = fallbackImages.indexOf(img.src);
+                    const nextIndex = currentIndex + 1;
+                    
+                    if (nextIndex < fallbackImages.length) {
+                        img.src = fallbackImages[nextIndex];
+                    } else {
+                        // Créer une image SVG de fallback personnalisée
+                        img.src = 'data:image/svg+xml;base64,' + btoa(`
+                            <svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#3730a3;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                <rect width="800" height="600" fill="url(#grad)"/>
+                                <text x="400" y="280" font-family="Arial, sans-serif" font-size="48" font-weight="bold" text-anchor="middle" fill="white">Af-MeD</text>
+                                <text x="400" y="320" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#67e8f9">Système Hospitalier IA</text>
+                                <circle cx="400" cy="380" r="40" fill="none" stroke="#ff6b6b" stroke-width="3"/>
+                                <path d="M380 380 L395 395 L420 370" stroke="#ff6b6b" stroke-width="3" fill="none"/>
+                            </svg>
+                        `);
+                    }
+                }
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fonctionnalités Principales -->
+    <section id="fonctionnalites" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                    Une Solution <span class="gradient-text">Complète</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Af-MeD couvre tous les aspects de la gestion hospitalière avec des modules spécialisés 
+                    pour chaque professionnel de santé.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Espace Médecin -->
+                <div class="bg-gradient-to-br from-blue-50 to-indigo-100 p-8 rounded-2xl card-hover">
+                    <div class="bg-blue-600 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-user-md text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Espace Médecin</h3>
+                    <p class="text-gray-600 mb-6">
+                        Consultations, diagnostics IA, prescriptions intelligentes, dossiers patients complets.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Aide au diagnostic par IA</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Alertes allergies critiques</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Historique médical complet</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Certificats automatisés</li>
+                    </ul>
+                </div>
+
+                <!-- Espace Infirmière -->
+                <div class="bg-gradient-to-br from-green-50 to-emerald-100 p-8 rounded-2xl card-hover">
+                    <div class="bg-green-600 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-user-nurse text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Espace Infirmière</h3>
+                    <p class="text-gray-600 mb-6">
+                        Soins patients, gestion lits, paramètres vitaux, synchronisation temps réel.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Monitoring IoT temps réel</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Gestion chambres & lits</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Alertes prédictives</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Notes de soins</li>
+                    </ul>
+                </div>
+
+                <!-- Laboratoire -->
+                <div class="bg-gradient-to-br from-purple-50 to-violet-100 p-8 rounded-2xl card-hover">
+                    <div class="bg-purple-600 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-flask text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Laboratoire IA</h3>
+                    <p class="text-gray-600 mb-6">
+                        Analyses automatisées, détection anomalies, résultats prédictifs.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Analyse IA des résultats</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Détection valeurs critiques</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Impression automatique</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Workflow optimisé</li>
+                    </ul>
+                </div>
+
+                <!-- Pharmacie -->
+                <div class="bg-gradient-to-br from-orange-50 to-amber-100 p-8 rounded-2xl card-hover">
+                    <div class="bg-orange-600 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-pills text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Pharmacie Intelligente</h3>
+                    <p class="text-gray-600 mb-6">
+                        Dispensation sécurisée, gestion stock, interactions médicamenteuses.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Vérification interactions IA</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Gestion stock automatique</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Alertes péremption</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Posologie optimisée</li>
+                    </ul>
+                </div>
+
+                <!-- Caissier -->
+                <div class="bg-gradient-to-br from-red-50 to-pink-100 p-8 rounded-2xl card-hover">
+                    <div class="bg-red-600 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-cash-register text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Facturation Automatique</h3>
+                    <p class="text-gray-600 mb-6">
+                        Paiements, factures, reçus, rapports financiers automatisés.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Calculs automatiques</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Impression A4 professionnelle</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Historique complet</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Rapports financiers</li>
+                    </ul>
+                </div>
+
+                <!-- Secrétaire -->
+                <div class="bg-gradient-to-br from-teal-50 to-cyan-100 p-8 rounded-2xl card-hover">
+                    <div class="bg-teal-600 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-user-tie text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Accueil Numérique</h3>
+                    <p class="text-gray-600 mb-6">
+                        Enregistrement patients, rendez-vous, planning, rapports.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Enregistrement rapide</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Planning intelligent</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Gestion rendez-vous</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Rapports automatisés</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies & Innovation -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                    Technologies <span class="gradient-text">Innovantes</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Af-MeD intègre les dernières innovations technologiques pour une expérience utilisateur exceptionnelle.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="bg-blue-600 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-brain text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Intelligence Artificielle</h3>
+                    <p class="text-gray-600">Diagnostic prédictif, optimisation traitements, détection anomalies</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-green-600 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-wifi text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">IoT Médical</h3>
+                    <p class="text-gray-600">Monitoring temps réel, capteurs connectés, alertes automatiques</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-purple-600 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shield-alt text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Sécurité RGPD</h3>
+                    <p class="text-gray-600">Chiffrement bout-en-bout, conformité européenne, audit complet</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-orange-600 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-mobile-alt text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Responsive Design</h3>
+                    <p class="text-gray-600">Interface adaptative, mobile-first, expérience optimisée</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avantages -->
+    <section id="avantages" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-8">
+                        Pourquoi Choisir <span class="gradient-text">Af-MeD</span> ?
+                    </h2>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                <i class="fas fa-rocket text-blue-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Gain d'Efficacité 40%</h3>
+                                <p class="text-gray-600">Automatisation des tâches répétitives et optimisation des workflows médicaux.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-3 rounded-lg mr-4">
+                                <i class="fas fa-heart text-green-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Sécurité Patient Maximale</h3>
+                                <p class="text-gray-600">Alertes critiques, prévention erreurs médicales, traçabilité complète.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="bg-purple-100 p-3 rounded-lg mr-4">
+                                <i class="fas fa-euro-sign text-purple-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">ROI 200% en 12 mois</h3>
+                                <p class="text-gray-600">Réduction des coûts opérationnels et amélioration de la rentabilité.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="bg-orange-100 p-3 rounded-lg mr-4">
+                                <i class="fas fa-users text-orange-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Satisfaction 98%</h3>
+                                <p class="text-gray-600">Interface intuitive appréciée par tous les professionnels de santé.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Équipe médicale" 
+                         class="rounded-2xl shadow-2xl">
+                    <div class="absolute inset-0 bg-gradient-to-t from-blue-600/20 to-transparent rounded-2xl"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Démo Interactive -->
+    <section id="demo" class="py-20 text-white" style="background: linear-gradient(135deg, #0c4a6e 0%, #164e63 50%, #155e75 100%);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-8">
+                Découvrez Af-MeD en Action
+            </h2>
+            <p class="text-xl text-gray-100 mb-12 max-w-3xl mx-auto">
+                Testez notre démo interactive et découvrez comment Af-MeD peut transformer votre établissement de santé.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white/10 backdrop-blur-sm p-6 rounded-2xl">
+                    <i class="fas fa-laptop-medical text-4xl mb-4" style="color: #67e8f9;"></i>
+                    <h3 class="text-xl font-bold mb-2">Démo en Ligne</h3>
+                    <p class="text-gray-200 mb-4">Accédez à notre environnement de démonstration complet</p>
+                    <a href="http://localhost:3000" target="_blank" class="px-6 py-2 rounded-lg font-semibold transition-colors inline-block text-white" style="background: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 100%);" onmouseover="this.style.background='linear-gradient(135deg, #0284c7 0%, #0891b2 100%)'" onmouseout="this.style.background='linear-gradient(135deg, #0ea5e9 0%, #06b6d4 100%)'">
+                        Tester Maintenant
+                    </a>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-sm p-6 rounded-2xl">
+                    <i class="fas fa-video text-4xl mb-4" style="color: #ff6b6b;"></i>
+                    <h3 class="text-xl font-bold mb-2">Présentation Vidéo</h3>
+                    <p class="text-gray-200 mb-4">Regardez notre présentation complète des fonctionnalités</p>
+                    <button class="px-6 py-2 rounded-lg font-semibold transition-colors text-white" style="background-color: #1e40af;" onmouseover="this.style.backgroundColor='#1d4ed8'" onmouseout="this.style.backgroundColor='#1e40af'">
+                        Voir la Vidéo
+                    </button>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-sm p-6 rounded-2xl">
+                    <i class="fas fa-calendar-alt text-4xl mb-4" style="color: #67e8f9;"></i>
+                    <h3 class="text-xl font-bold mb-2">Rendez-vous Personnalisé</h3>
+                    <p class="text-gray-200 mb-4">Planifiez une démonstration adaptée à vos besoins</p>
+                    <button class="px-6 py-2 rounded-lg font-semibold transition-colors text-white" style="background-color: #1e40af;" onmouseover="this.style.backgroundColor='#1d4ed8'" onmouseout="this.style.backgroundColor='#1e40af'">
+                        Planifier
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl max-w-4xl mx-auto">
+                <h3 class="text-2xl font-bold mb-6">Identifiants de Démonstration</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-left">
+                    <div class="bg-white/10 p-4 rounded-lg">
+                        <h4 class="font-bold mb-2" style="color: #67e8f9;">👨‍⚕️ Médecin</h4>
+                        <p class="text-sm">Email: bcnono@udm.cm</p>
+                        <p class="text-sm">Mot de passe: admin123</p>
+                    </div>
+                    <div class="bg-white/10 p-4 rounded-lg">
+                        <h4 class="font-bold mb-2" style="color: #ff6b6b;">👩‍⚕️ Infirmière</h4>
+                        <p class="text-sm">Email: cela@gmail.com</p>
+                        <p class="text-sm">Mot de passe: admin123</p>
+                    </div>
+                    <div class="bg-white/10 p-4 rounded-lg">
+                        <h4 class="font-bold mb-2" style="color: #67e8f9;">💰 Caissier</h4>
+                        <p class="text-sm">Email: ange@gmail.com</p>
+                        <p class="text-sm">Mot de passe: admin123</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 text-white" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-4xl font-bold mb-8">
+                        Prêt à Révolutionner votre <span style="color: #67e8f9;">Hôpital</span> ?
+                    </h2>
+                    <p class="text-xl mb-8" style="color: #bae6fd;">
+                        Contactez-nous pour une démonstration personnalisée et découvrez comment Af-MeD peut transformer votre établissement.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-xl mr-4" style="color: #ff6b6b;"></i>
+                            <span>contact@af-med.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-xl mr-4" style="color: #ff6b6b;"></i>
+                            <span>+33 1 23 45 67 89</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-xl mr-4" style="color: #ff6b6b;"></i>
+                            <span>Paris, France</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 flex space-x-4">
+                        <a href="#" class="p-3 rounded-lg transition-colors" style="background-color: #0ea5e9;" onmouseover="this.style.backgroundColor='#0284c7'" onmouseout="this.style.backgroundColor='#0ea5e9'">
+                            <i class="fab fa-linkedin text-xl text-white"></i>
+                        </a>
+                        <a href="#" class="p-3 rounded-lg transition-colors" style="background-color: #06b6d4;" onmouseover="this.style.backgroundColor='#0891b2'" onmouseout="this.style.backgroundColor='#06b6d4'">
+                            <i class="fab fa-twitter text-xl text-white"></i>
+                        </a>
+                        <a href="#" class="p-3 rounded-lg transition-colors" style="background-color: #374151;" onmouseover="this.style.backgroundColor='#4b5563'" onmouseout="this.style.backgroundColor='#374151'">
+                            <i class="fab fa-github text-xl text-white"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="p-8 rounded-2xl" style="background: linear-gradient(135deg, #1e40af 0%, #3730a3 100%);"
+                    <h3 class="text-2xl font-bold mb-6">Demander une Démo</h3>
+                    <form class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Nom complet</label>
+                            <input type="text" class="w-full px-4 py-3 bg-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Email professionnel</label>
+                            <input type="email" class="w-full px-4 py-3 bg-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Établissement</label>
+                            <input type="text" class="w-full px-4 py-3 bg-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 bg-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-yellow-500 text-gray-900 py-3 rounded-lg font-semibold hover:bg-yellow-400 transition-colors">
+                            Envoyer la Demande
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 py-12 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-heartbeat text-2xl text-blue-400 mr-2"></i>
+                        <span class="text-xl font-bold">Af-MeD</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Révolutionnons ensemble la gestion hospitalière avec l'intelligence artificielle et l'innovation.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Produit</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Fonctionnalités</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Tarifs</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Sécurité</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">API</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Support</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Documentation</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Formation</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Support 24/7</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Communauté</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Entreprise</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">À propos</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Carrières</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Presse</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Partenaires</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Af-MeD. Tous droits réservés. | Politique de confidentialité | Conditions d'utilisation</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-button').addEventListener('click', function() {
+            // Add mobile menu functionality here
+            alert('Menu mobile - À implémenter');
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Merci pour votre demande ! Nous vous contacterons bientôt.');
+        });
+
+        // Animate on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards
+        document.querySelectorAll('.card-hover').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
